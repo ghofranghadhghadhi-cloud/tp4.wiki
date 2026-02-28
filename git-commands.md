@@ -1,6 +1,6 @@
 # Git commands
 > git clone <repo>:clone repository
-> git status: chech changes
+> git status: check changes
 > git add <file>:stage file
 > git commit -m "message" :commit changes
 > gt push origine main:puch changes
